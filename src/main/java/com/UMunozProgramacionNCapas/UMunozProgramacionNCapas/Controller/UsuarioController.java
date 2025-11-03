@@ -8,7 +8,6 @@ import com.UMunozProgramacionNCapas.UMunozProgramacionNCapas.ML.Usuario;
 import com.UMunozProgramacionNCapas.UMunozProgramacionNCapas.DAO.UsuarioDAOImplementation;
 import com.UMunozProgramacionNCapas.UMunozProgramacionNCapas.ML.Colonia;
 import com.UMunozProgramacionNCapas.UMunozProgramacionNCapas.ML.Direccion;
-import com.UMunozProgramacionNCapas.UMunozProgramacionNCapas.ML.Municipio;
 import com.UMunozProgramacionNCapas.UMunozProgramacionNCapas.ML.Result;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -51,7 +50,7 @@ public class UsuarioController {
         Usuario usuario = new Usuario();
         Direccion direccion = new Direccion();
         Colonia colonia = new Colonia();
-        Municipio municipio = new Municipio();
+        
         
         direccion.setColonia(colonia);
         
